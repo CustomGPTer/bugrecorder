@@ -1,10 +1,8 @@
-**Bug Recorder 1.0.1**
+**Bug Recorder 1.0.2**
 
-Fixes and polish.
+Clearer drawing.
 
-- Drawing tools while recording are now a clearer three-row panel: tools, colours, then Undo, Clear, Tap app and Done
-- Your reports show a still from each video, its length and the app's icon, with a "Crash found" or "Logs" tag when developer mode added them
-- Developer mode no longer saves a report when a hidden background part of Android stops responding; it only reacts to apps you can open, or the app you're testing
-- Clearer guide text for Show taps and the "Display over other apps" permission
+- The drawing tools' last button is now "Clear & close", so it's clear that it removes your drawings and closes the tools. Drawings stay in the video for the moments they were on screen
+- New page in the first-start guide, "Point at the problem": how to draw arrows and boxes, how long to leave them showing, and what Undo, Clear, Tap app and Clear & close do. Open it any time from Settings
 
 Android 10 or later. SHA-256 of BugRecorder.apk is in SHA256SUMS.
