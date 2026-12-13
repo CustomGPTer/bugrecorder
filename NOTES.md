@@ -1,8 +1,10 @@
-**Bug Recorder 1.0.2**
+**Bug Recorder 1.0.3**
 
-Clearer drawing.
+Fixes and polish.
 
-- The drawing tools' last button is now "Clear & close", so it's clear that it removes your drawings and closes the tools. Drawings stay in the video for the moments they were on screen
-- New page in the first-start guide, "Point at the problem": how to draw arrows and boxes, how long to leave them showing, and what Undo, Clear, Tap app and Clear & close do. Open it any time from Settings
+- Fixed a crash when opening the app with "Ready to report" on, on slower phones
+- Delete on the recording card now asks before throwing the recording away, like the bubble does
+- The bubble menu has icons for each action and a clearer layout
+- The drawing tools picture in the guide reads better in dark mode
 
 Android 10 or later. SHA-256 of BugRecorder.apk is in SHA256SUMS.
